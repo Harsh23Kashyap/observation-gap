@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "authored_trials": 12,
+  "natural_trial_scores": 0,
+  "iterations": 100,
+  "rows": [
+    {
+      "mode": "ista",
+      "max_logit_difference": 0.0,
+      "max_kernel_gradient_difference": 1.951563910473908e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "mode": "fista",
+      "max_logit_difference": 0.0,
+      "max_kernel_gradient_difference": 4.336808689942018e-18,
+      "tolerance": 1e-10
+    }
+  ],
+  "scope": "Fixed event support with at most one occurrence per channel, fixed baseline, signed amplitudes, zero sparse penalty, no group/Q/top-k, stride1. Forward and training gradient match only in this reviewed subcase."
+}

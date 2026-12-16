@@ -1,0 +1,6 @@
+{
+  "cases": 474,
+  "outcome_selection": false,
+  "max_linear_decomposition_residual": 1.0658141036401503e-14,
+  "decomposition_scope": "Least-squares recovery of saved logit contributions only for full active-design rank; not original saved amplitudes or latent truth."
+}

@@ -1,0 +1,9 @@
+{
+  "torch": "2.10.0",
+  "numpy": "2.4.2",
+  "dtype": "float64 kernels/data, float32 FISTA momentum",
+  "cpu_only": true,
+  "threads": 2,
+  "deterministic_algorithms": true,
+  "model_calls_started_after_protocol": true
+}

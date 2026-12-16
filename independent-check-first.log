@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_records": 120,
+  "all_metric_rows_reconstructed": 231552,
+  "selected_numpy_inference_cases": 8640,
+  "max_logit_difference": 6.465938895416912e-13,
+  "inference_tolerance": 5e-07,
+  "scope": "All saved inputs, split/mask boundaries, data units, baseline leakage boundaries, prediction metrics and means; separate NumPy first/last-row replay for every source/seed/condition/policy. No independent retraining or biological interpretation validation."
+}

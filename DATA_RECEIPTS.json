@@ -1,0 +1,361 @@
+{
+  "doi": "10.17632/rzfyr2886h.1",
+  "version": 1,
+  "license": "CC BY4.0 shown onpublicdatasetpage",
+  "page": "https://data.mendeley.com/datasets/rzfyr2886h/1",
+  "published_date_note": "Initialserverrender13March2025;fullyloadednativeUI14March2025. Use DOI/versionasidentity,notdateprecision.",
+  "files": [
+    {
+      "path": "data/archives/dopamine-spiking-eshel-uchida.zip",
+      "sha256": "3b0801453ec31a815ba2c429e320441957ecb75dc85649353ea2a94b0a94a5ca",
+      "bytes": 1002064,
+      "url": "https://data.mendeley.com/public-files/datasets/rzfyr2886h/files/2e07eca0-92de-4e34-b02b-2187c2d12f28/file_downloaded",
+      "acquisition": "Native public Download file link, no login; exact download path returned",
+      "entries": [
+        {
+          "path": "dopamine-spiking-eshel-uchida/",
+          "bytes": 0,
+          "compressed": 0
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/03_05_TT8_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2798096,
+          "compressed": 25751
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-01_15-31-27_TT6_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4082612,
+          "compressed": 25801
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_26_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3532176,
+          "compressed": 27698
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-14_14-16-28_TT3_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4280180,
+          "compressed": 29812
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/02_13_TT2_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 1908688,
+          "compressed": 16211
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/O_05-06_14-45-15_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3814324,
+          "compressed": 25425
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_26_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3532176,
+          "compressed": 23949
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_22_TT1_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2642768,
+          "compressed": 15603
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-15_14-05-06_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4110772,
+          "compressed": 41249
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_04-25_14-59-58_TT1_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2148596,
+          "compressed": 12932
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-15_14-05-06_TT2_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4110772,
+          "compressed": 38861
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/03_05_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2120528,
+          "compressed": 20086
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/03_15_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2727504,
+          "compressed": 22584
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_04-17_14-14-42_TT3_3_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 1725172,
+          "compressed": 10070
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-07_15-42-29_TT1_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3969716,
+          "compressed": 29763
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-08_15-58-47_TT2_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3221492,
+          "compressed": 25038
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/02_09_TT2_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2120528,
+          "compressed": 15837
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_19_TT7_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3009808,
+          "compressed": 21302
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-14_14-16-28_TT2_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4280180,
+          "compressed": 43089
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/L_08-29_14-53-56_TT8_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2896884,
+          "compressed": 19952
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-03_15-36-26_TT8_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3969716,
+          "compressed": 46144
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_04-29_16-11-32_TT6_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4012020,
+          "compressed": 42876
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-08_15-58-47_TT3_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3221492,
+          "compressed": 19832
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-16_14-37-34_TT3_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 4153076,
+          "compressed": 34007
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_05-07_15-42-29_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3969716,
+          "compressed": 22296
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_27_TT1_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3122768,
+          "compressed": 17531
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_04-26_14-57-34_TT3_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2063924,
+          "compressed": 16865
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/03_05_TT6_3_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2798096,
+          "compressed": 28570
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/L_09-01_16-15-56_TT8_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2995636,
+          "compressed": 22351
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_20_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2925072,
+          "compressed": 23781
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/03_07_TT8_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2656912,
+          "compressed": 37535
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/O_05-13_14-11-48_TT2_3_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3729588,
+          "compressed": 40814
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/03_15_TT6_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2727504,
+          "compressed": 20596
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/O_05-04_15-14-56_TT4_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2529780,
+          "compressed": 20849
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/02_11_TT2_4_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2289936,
+          "compressed": 19770
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_12_TT8_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2374672,
+          "compressed": 18585
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/D_04-27_15-28-29_TT1_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3828468,
+          "compressed": 23297
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_22_TT7_3_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 2642768,
+          "compressed": 11562
+        },
+        {
+          "path": "dopamine-spiking-eshel-uchida/10_19_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 3009808,
+          "compressed": 26810
+        }
+      ]
+    },
+    {
+      "path": "data/archives/dopamine-spiking-simulated.zip",
+      "sha256": "1a8f232c22dde83b4fe43fabc3ffccf63c2a3b88947128ce62bf134b653b16f2",
+      "bytes": 205125,
+      "url": "https://data.mendeley.com/public-files/datasets/rzfyr2886h/files/0640df78-f04c-4fa3-89e3-30bfe97a2b67/file_downloaded",
+      "acquisition": "Native public Download file link, no login; exact download path returned",
+      "entries": [
+        {
+          "path": "dopamine-spiking-simulated/",
+          "bytes": 0,
+          "compressed": 0
+        },
+        {
+          "path": "dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+          "bytes": 25863853,
+          "compressed": 203906
+        },
+        {
+          "path": "dopamine-spiking-simulated/kernels.npy",
+          "bytes": 416,
+          "compressed": 353
+        }
+      ]
+    },
+    {
+      "path": "data/archives/local-deconv-calscenario-longtrial-simulated.zip",
+      "sha256": "f35e21e5c976f22d1da1828477f9f8aa08ece6b5dc660e9cb3636a4f19d5b6c0",
+      "bytes": 919544,
+      "url": "https://data.mendeley.com/public-files/datasets/rzfyr2886h/files/87c3fbc8-d2c1-462e-bae6-51c50dd49496/file_downloaded",
+      "acquisition": "Native public Download file link, no login; exact download path returned",
+      "entries": [
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/",
+          "bytes": 0,
+          "compressed": 0
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/simulated_1neurons_800trials_25msbinres_8Hzbaseline_long_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 21417572,
+          "compressed": 457651
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/simulated_1neurons_25trials_25msbinres_8Hzbaseline_long_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 672413,
+          "compressed": 16400
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/simulated_1neurons_50trials_25msbinres_8Hzbaseline_long_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 1341533,
+          "compressed": 31335
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/code_q_regularization_matrix.pt",
+          "bytes": 938,
+          "compressed": 362
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/kernels.npy",
+          "bytes": 256,
+          "compressed": 182
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/simulated_1neurons_400trials_25msbinres_8Hzbaseline_long_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 10710372,
+          "compressed": 231913
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/simulated_1neurons_100trials_25msbinres_8Hzbaseline_long_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 2679972,
+          "compressed": 60438
+        },
+        {
+          "path": "local-deconv-calscenario-longtrial-simulated/simulated_1neurons_200trials_25msbinres_8Hzbaseline_long_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 5356836,
+          "compressed": 117511
+        }
+      ]
+    },
+    {
+      "path": "data/archives/local-deconv-calscenario-shorttrial-structured-simulated.zip",
+      "sha256": "01a0652cccbe17808c82e80de72a4acd467b9044d9402b0f5039665c5e84e287",
+      "bytes": 857764,
+      "url": "https://data.mendeley.com/public-files/datasets/rzfyr2886h/files/db668ab5-02b2-4a42-a9fd-1a2cbc29822d/file_downloaded",
+      "acquisition": "Native public Download file link, no login; exact download path returned",
+      "entries": [
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/",
+          "bytes": 0,
+          "compressed": 0
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_25trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 224406,
+          "compressed": 6509
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_100trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 887965,
+          "compressed": 22550
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/code_q_regularization_matrix.pt",
+          "bytes": 938,
+          "compressed": 362
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/test_simulated_1neurons_500trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 15440239,
+          "compressed": 204047
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_800trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 7081565,
+          "compressed": 162609
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_50trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 445526,
+          "compressed": 11816
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/kernels.npy",
+          "bytes": 256,
+          "compressed": 182
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_200trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 1772829,
+          "compressed": 42199
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_400trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 3542365,
+          "compressed": 82327
+        },
+        {
+          "path": "local-deconv-calscenario-shorttrial-structured-simulated/simulated_1neurons_1600trials_25msbinres_8Hzbaseline_nov_general_format_processed_kernellength16_kernelnum2_trainready.pt",
+          "bytes": 14159972,
+          "compressed": 320175
+        }
+      ]
+    }
+  ],
+  "no_scored_execution": true
+}

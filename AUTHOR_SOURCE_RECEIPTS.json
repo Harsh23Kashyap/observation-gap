@@ -1,0 +1,62 @@
+[
+  {
+    "path": "dunl/model.py",
+    "bytes": 35383,
+    "sha256": "3a47de519fc3f65d2805d74412039fb9197779cb4769f4446dbdfec863350aed",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/dunl/model.py"
+  },
+  {
+    "path": "dunl/datasetloader.py",
+    "bytes": 4337,
+    "sha256": "22408e73aa16ec28af23e84452a03f5350fd6a047dcae60d4a4c945a20451604",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/dunl/datasetloader.py"
+  },
+  {
+    "path": "config/instrcutions.yaml",
+    "bytes": 2362,
+    "sha256": "49b35cc76c4c76c7724b5c4762af51bd4f26df339585c8394a1b4c922a40fb0e",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/config/instrcutions.yaml"
+  },
+  {
+    "path": "config/local_deconv_simulated_config.yaml",
+    "bytes": 4939,
+    "sha256": "c9031e323e213881cdb72d4606f942ec0a0963eeca008589eb23e4ca7ac3adbf",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/config/local_deconv_simulated_config.yaml"
+  },
+  {
+    "path": "dunl/preprocess_scripts/generate_simulated_data_local_deconv_spiking_into_dataformat.py",
+    "bytes": 12372,
+    "sha256": "12ecd2374128e52352a220da771e1355e98bfbb0fd3bcf5327ca488b2010f158",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/dunl/preprocess_scripts/generate_simulated_data_local_deconv_spiking_into_dataformat.py"
+  },
+  {
+    "path": "dunl/train_sharekernels_acrossneurons.py",
+    "bytes": 14573,
+    "sha256": "415c9e242abcfc26cddf5a7e5c33a58fce5c44e3351c639f0fdc3edad950ea5f",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/dunl/train_sharekernels_acrossneurons.py"
+  },
+  {
+    "path": "config/dopamine_spiking_eshel_uchida_config.yaml",
+    "bytes": 4942,
+    "sha256": "94c511607a5a3782ee20653505bf3a615eaa81e87840139a473de0ae99ef30d3",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/config/dopamine_spiking_eshel_uchida_config.yaml"
+  },
+  {
+    "path": "config/dopamine_spiking_eshel_uchida_code122_kernel011_config.yaml",
+    "bytes": 5118,
+    "sha256": "c285dafe079c9b803f35dfa5c5d9a9156177cdc2b8c57dc3dda4b5f4d57dc02a",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/config/dopamine_spiking_eshel_uchida_code122_kernel011_config.yaml"
+  },
+  {
+    "path": "dunl/lossfunc.py",
+    "bytes": 1205,
+    "sha256": "241459bd5d25eed8ac98a745ff625803307e14f6fdd02b1cd832e176642e7b02",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/dunl/lossfunc.py"
+  },
+  {
+    "path": "dunl/preprocess_scripts/preprocess_data_dopamine_spiking_eshel_into_dataformat.py",
+    "bytes": 12125,
+    "sha256": "09e072c96ae23b00a9fd73e29c7c2f280f498ec414846ecbbe09db2691f54728",
+    "url": "https://raw.githubusercontent.com/btolooshams/dunl-compneuro/23a34f40b122c3ccf3715995f0dd19fcbbcb46a2/dunl/preprocess_scripts/preprocess_data_dopamine_spiking_eshel_into_dataformat.py"
+  }
+]

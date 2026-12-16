@@ -1,0 +1,8 @@
+{
+  "terminal": true,
+  "fits": 6,
+  "source_records": 120,
+  "test_trials_biological_per_seed": 1744,
+  "test_trials_simulation_per_seed": 10,
+  "no_rerun": true
+}

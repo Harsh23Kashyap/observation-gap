@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "authored_fixture": true,
+  "natural_model_calls": 0,
+  "maximum_gradient_error": 1.5728445212914721e-09,
+  "tolerance": 1e-08
+}

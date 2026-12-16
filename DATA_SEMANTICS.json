@@ -1,0 +1,1102 @@
+{
+  "scored_model_calls": 0,
+  "files": [
+    {
+      "file": "02_09_TT2_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 150,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "02_11_TT2_4_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 162,
+      "y_min": 0.0,
+      "y_max": 0.20000000298023224,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "02_13_TT2_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 135,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "03_05_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 150,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "03_05_TT6_3_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 198,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "03_05_TT8_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 198,
+      "y_min": 0.0,
+      "y_max": 0.20000000298023224,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "03_07_TT8_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 188,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 2.384185791015625e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "03_15_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 193,
+      "y_min": 0.0,
+      "y_max": 0.20000000298023224,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "03_15_TT6_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 193,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_12_TT8_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 168,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_19_TT7_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 213,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_19_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 213,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_20_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 207,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_22_TT1_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 187,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_22_TT7_3_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 187,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_26_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 250,
+      "y_min": 0.0,
+      "y_max": 0.07999999821186066,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_26_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 250,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "10_27_TT1_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 221,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_04-17_14-14-42_TT3_3_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 122,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_04-25_14-59-58_TT1_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 152,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_04-26_14-57-34_TT3_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 146,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_04-27_15-28-29_TT1_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 271,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_04-29_16-11-32_TT6_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 284,
+      "y_min": 0.0,
+      "y_max": 0.23999999463558197,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-01_15-31-27_TT6_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 289,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-03_15-36-26_TT8_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 281,
+      "y_min": 0.0,
+      "y_max": 0.2800000011920929,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-07_15-42-29_TT1_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 281,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-07_15-42-29_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 281,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-08_15-58-47_TT2_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 228,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-08_15-58-47_TT3_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 228,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-14_14-16-28_TT2_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 303,
+      "y_min": 0.0,
+      "y_max": 0.23999999463558197,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-14_14-16-28_TT3_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 303,
+      "y_min": 0.0,
+      "y_max": 0.20000000298023224,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-15_14-05-06_TT2_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 291,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-15_14-05-06_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 291,
+      "y_min": 0.0,
+      "y_max": 0.2800000011920929,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "D_05-16_14-37-34_TT3_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 294,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 0.0,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "L_08-29_14-53-56_TT8_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 205,
+      "y_min": 0.0,
+      "y_max": 0.20000000298023224,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "L_09-01_16-15-56_TT8_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 212,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "O_05-04_15-14-56_TT4_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 179,
+      "y_min": 0.0,
+      "y_max": 0.11999999731779099,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "O_05-06_14-45-15_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 270,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    },
+    {
+      "file": "O_05-13_14-11-48_TT2_3_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt",
+      "trials": 264,
+      "y_min": 0.0,
+      "y_max": 0.1599999964237213,
+      "max_raster_mean_difference": 0.0,
+      "max_preperiod_baseline_logit_difference": 4.76837158203125e-07,
+      "x_values": [
+        0.0,
+        1.0
+      ],
+      "support_counts_per_channel": [
+        0.0,
+        1.0
+      ],
+      "min_event_bin": 39,
+      "max_event_bin": 99,
+      "trial_type_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0
+      ],
+      "finite": true
+    }
+  ],
+  "num_files": 39,
+  "trials": 8638,
+  "all_fractional_spike_counts_match": true,
+  "all_baselines_match_first1000ms": true,
+  "support_at_most_one_event_per_channel": true
+}

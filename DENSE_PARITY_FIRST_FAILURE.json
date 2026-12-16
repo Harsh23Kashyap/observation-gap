@@ -1,0 +1,8 @@
+{
+  "fixture": "FISTA100,12authoredtrials,float64kernels",
+  "max_logit_difference": 5.885941289918151e-08,
+  "max_gradient_difference": 1.536779601143956e-11,
+  "required_tolerance": 1e-10,
+  "cause": "Author FISTA explicitly casts its momentum state tofloat32. First dense version used Python double momentum.",
+  "correction": "Match source float32 momentum; no tolerance relaxation or natural-data scoring."
+}

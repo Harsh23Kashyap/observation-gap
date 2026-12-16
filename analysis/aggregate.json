@@ -1,0 +1,540 @@
+{
+  "aggregation": "Within-neuron trial means, then three seed means, then equal neuron/file means. Descriptive file bootstrap; animal independence not established.",
+  "datasets": {
+    "biological": {
+      "equal_units": 39,
+      "conditions": [
+        "iid_20",
+        "iid_40",
+        "iid_60",
+        "block_20",
+        "block_40",
+        "block_60"
+      ],
+      "policies": [
+        "masked100",
+        "interpolate100",
+        "baseline100",
+        "zero100",
+        "masked1000",
+        "full100"
+      ],
+      "metrics": [
+        "hidden_cross_entropy",
+        "hidden_mse",
+        "observed_cross_entropy"
+      ],
+      "means": [
+        [
+          [
+            0.04644561754796815,
+            0.00036950390542546673,
+            0.04213853739475179
+          ],
+          [
+            0.046267204356370766,
+            0.0003389909934109707,
+            0.04212246586801428
+          ],
+          [
+            0.046313441324267755,
+            0.0003369719607457564,
+            0.04215659497370198
+          ],
+          [
+            0.046544306623232175,
+            0.00034086738448841806,
+            0.042178210113605646
+          ],
+          [
+            0.04844065839700201,
+            0.00055363272783582,
+            0.041955162815620776
+          ],
+          [
+            0.045139494204255504,
+            0.00029585196118482593,
+            0.04217455117935181
+          ]
+        ],
+        [
+          [
+            0.04708090025484329,
+            0.0003615183819578879,
+            0.04142789918996665
+          ],
+          [
+            0.04717040849569952,
+            0.0003533574231448394,
+            0.04137243313035738
+          ],
+          [
+            0.04699225424885727,
+            0.00034157668166919083,
+            0.04148214206803856
+          ],
+          [
+            0.04753486535899248,
+            0.0003494107256612989,
+            0.04156881010288983
+          ],
+          [
+            0.05268125575579093,
+            0.0008509095363277775,
+            0.04114627445881732
+          ],
+          [
+            0.04542273969642098,
+            0.00029506080287231815,
+            0.04150750253316303
+          ]
+        ],
+        [
+          [
+            0.046613468509352836,
+            0.00035065095538179363,
+            0.04091276597546479
+          ],
+          [
+            0.04695724753962226,
+            0.00036016539813654654,
+            0.04078721176195281
+          ],
+          [
+            0.046582168281042176,
+            0.00034028707278157844,
+            0.041005290641319685
+          ],
+          [
+            0.04746412723196848,
+            0.00035261695938387604,
+            0.04117809404879039
+          ],
+          [
+            0.05687875725678525,
+            0.0017362019208990674,
+            0.0404839692859227
+          ],
+          [
+            0.0449181000999075,
+            0.0002909766231444167,
+            0.04100193746848124
+          ]
+        ],
+        [
+          [
+            0.044875023797762696,
+            0.0003173923006290216,
+            0.04244111537810291
+          ],
+          [
+            0.04605546907567345,
+            0.0003715558986027096,
+            0.04244360960238995
+          ],
+          [
+            0.04486069178382567,
+            0.0003152390184478729,
+            0.04244640911965427
+          ],
+          [
+            0.04596462369959486,
+            0.0003269099273533749,
+            0.04245804850260105
+          ],
+          [
+            0.06016053927158078,
+            0.002578087960505475,
+            0.0422613819847362
+          ],
+          [
+            0.04338997637602128,
+            0.0002796814247039156,
+            0.04245251195580023
+          ]
+        ],
+        [
+          [
+            0.04276529739921854,
+            0.00029886466541305206,
+            0.042974041063176434
+          ],
+          [
+            0.043695758200589255,
+            0.00034351026029589405,
+            0.04298769771708775
+          ],
+          [
+            0.04275774003277844,
+            0.0002976075811447183,
+            0.042982787071452526
+          ],
+          [
+            0.043659181885276004,
+            0.0003068868151057084,
+            0.0430020264143789
+          ],
+          [
+            0.06009317208270806,
+            0.003799815202764543,
+            0.042760498330499684
+          ],
+          [
+            0.04150713381619478,
+            0.0002680346154685241,
+            0.042986731421248495
+          ]
+        ],
+        [
+          [
+            0.04251636165875177,
+            0.00029545909983530883,
+            0.04339090140442677
+          ],
+          [
+            0.043548870121572124,
+            0.00035121578702052155,
+            0.043417576490764644
+          ],
+          [
+            0.04251721089777427,
+            0.00029476597466133233,
+            0.04340334392689916
+          ],
+          [
+            0.04340467523082925,
+            0.00030401691791594475,
+            0.04342976630363428
+          ],
+          [
+            0.058735801980922465,
+            0.0040319260888895,
+            0.0431140824770315
+          ],
+          [
+            0.04135050847855953,
+            0.0002662280607182587,
+            0.04341247234777039
+          ]
+        ]
+      ],
+      "primary_block40_masked_minus_interpolated": -0.0009304608013707172,
+      "descriptive_bootstrap_95": [
+        -0.0011216616636476608,
+        -0.0007449918055078922
+      ],
+      "masked_wins": 37,
+      "ties": 0,
+      "masked_losses": 2,
+      "per_unit_primary": {
+        "data/released/dopamine-spiking-eshel-uchida/02_09_TT2_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0005381404258241324,
+        "data/released/dopamine-spiking-eshel-uchida/02_11_TT2_4_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.002206075959972985,
+        "data/released/dopamine-spiking-eshel-uchida/02_13_TT2_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0009536621882291624,
+        "data/released/dopamine-spiking-eshel-uchida/03_05_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0006989406988373095,
+        "data/released/dopamine-spiking-eshel-uchida/03_05_TT6_3_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0004940030024408321,
+        "data/released/dopamine-spiking-eshel-uchida/03_05_TT8_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0018320078472412599,
+        "data/released/dopamine-spiking-eshel-uchida/03_07_TT8_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0019625027846090493,
+        "data/released/dopamine-spiking-eshel-uchida/03_15_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0010987451527814038,
+        "data/released/dopamine-spiking-eshel-uchida/03_15_TT6_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0005122591902300966,
+        "data/released/dopamine-spiking-eshel-uchida/10_12_TT8_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0014985531538932728,
+        "data/released/dopamine-spiking-eshel-uchida/10_19_TT7_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0004875137018049147,
+        "data/released/dopamine-spiking-eshel-uchida/10_19_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0013284490542870633,
+        "data/released/dopamine-spiking-eshel-uchida/10_20_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.00017590105592422273,
+        "data/released/dopamine-spiking-eshel-uchida/10_22_TT1_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0003601837114512729,
+        "data/released/dopamine-spiking-eshel-uchida/10_22_TT7_3_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0005486919869812194,
+        "data/released/dopamine-spiking-eshel-uchida/10_26_TT6_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.00037571283324562554,
+        "data/released/dopamine-spiking-eshel-uchida/10_26_TT7_2_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0004988019587460965,
+        "data/released/dopamine-spiking-eshel-uchida/10_27_TT1_1_CommonFormat_verified_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": 0.00020651478975888815,
+        "data/released/dopamine-spiking-eshel-uchida/D_04-17_14-14-42_TT3_3_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0006194784296502248,
+        "data/released/dopamine-spiking-eshel-uchida/D_04-25_14-59-58_TT1_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0019150450255249717,
+        "data/released/dopamine-spiking-eshel-uchida/D_04-26_14-57-34_TT3_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0010386473672056654,
+        "data/released/dopamine-spiking-eshel-uchida/D_04-27_15-28-29_TT1_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.00046178534384201317,
+        "data/released/dopamine-spiking-eshel-uchida/D_04-29_16-11-32_TT6_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.002079550987273679,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-01_15-31-27_TT6_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0009636853029028822,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-03_15-36-26_TT8_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0016777511628870007,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-07_15-42-29_TT1_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0012581896854915453,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-07_15-42-29_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.00043959003948690345,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-08_15-58-47_TT2_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0010866150305833544,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-08_15-58-47_TT3_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -3.588916863676156e-05,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-14_14-16-28_TT2_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0013133914698261265,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-14_14-16-28_TT3_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0011590525192135964,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-15_14-05-06_TT2_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.001210935550231107,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-15_14-05-06_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0017298657757239475,
+        "data/released/dopamine-spiking-eshel-uchida/D_05-16_14-37-34_TT3_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0009507059973141996,
+        "data/released/dopamine-spiking-eshel-uchida/L_08-29_14-53-56_TT8_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": 9.947376026731014e-05,
+        "data/released/dopamine-spiking-eshel-uchida/L_09-01_16-15-56_TT8_4_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0006442787621830162,
+        "data/released/dopamine-spiking-eshel-uchida/O_05-04_15-14-56_TT4_1_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0008275318047062871,
+        "data/released/dopamine-spiking-eshel-uchida/O_05-06_14-45-15_TT8_2_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0007325675193654499,
+        "data/released/dopamine-spiking-eshel-uchida/O_05-13_14-11-48_TT2_3_Common_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0008792581549355166
+      }
+    },
+    "simulation": {
+      "equal_units": 40,
+      "conditions": [
+        "iid_20",
+        "iid_40",
+        "iid_60",
+        "block_20",
+        "block_40",
+        "block_60"
+      ],
+      "policies": [
+        "masked100",
+        "interpolate100",
+        "baseline100",
+        "zero100",
+        "masked1000",
+        "full100"
+      ],
+      "metrics": [
+        "hidden_cross_entropy",
+        "hidden_mse",
+        "observed_cross_entropy"
+      ],
+      "means": [
+        [
+          [
+            0.05396999815693761,
+            0.0005805497789168611,
+            0.04624979226596993
+          ],
+          [
+            0.05333896226002366,
+            0.0004418959522703083,
+            0.04628051963310369
+          ],
+          [
+            0.05369897553168209,
+            0.00044553958565248674,
+            0.04627900554436286
+          ],
+          [
+            0.05399639566131052,
+            0.0004514139386275681,
+            0.04629751698221758
+          ],
+          [
+            0.057178428513583346,
+            0.0013562434439131914,
+            0.04598966205131627
+          ],
+          [
+            0.05239882550078835,
+            0.000404049218238941,
+            0.04629064845884328
+          ]
+        ],
+        [
+          [
+            0.05604209018594619,
+            0.000769163751533784,
+            0.0445562953130091
+          ],
+          [
+            0.05499724145623698,
+            0.0005039461506930198,
+            0.04462481239058545
+          ],
+          [
+            0.055311355167272355,
+            0.0004974479224796556,
+            0.044662632512541024
+          ],
+          [
+            0.056000933177262215,
+            0.0005059005224872075,
+            0.04474848697788103
+          ],
+          [
+            0.06687469018363869,
+            0.0033045479167878077,
+            0.04416300506968336
+          ],
+          [
+            0.053598806091462135,
+            0.0004460604381381493,
+            0.04468355568333247
+          ]
+        ],
+        [
+          [
+            0.05597306595397813,
+            0.0006006386641464345,
+            0.04250803588377858
+          ],
+          [
+            0.05543020569166522,
+            0.0005077954361015444,
+            0.042598636513487685
+          ],
+          [
+            0.0556921395317008,
+            0.0004957237082008201,
+            0.04263336843970249
+          ],
+          [
+            0.056655384644578845,
+            0.0005057171737839151,
+            0.04278090943150177
+          ],
+          [
+            0.06735652136873935,
+            0.0028294368044424613,
+            0.04201314382674486
+          ],
+          [
+            0.05371780847383488,
+            0.0004544790010711684,
+            0.042675526958349856
+          ]
+        ],
+        [
+          [
+            0.04725830111197912,
+            0.000440404910795604,
+            0.04728601274747184
+          ],
+          [
+            0.047205499951534585,
+            0.0003782439481932423,
+            0.047299760431552096
+          ],
+          [
+            0.04714375123869964,
+            0.0003760970569260756,
+            0.04729412848923598
+          ],
+          [
+            0.0475526496995938,
+            0.000380739652608869,
+            0.04729870744637195
+          ],
+          [
+            0.05685948507931793,
+            0.002767329912524029,
+            0.04705295298180702
+          ],
+          [
+            0.04596980327407844,
+            0.000347079391092289,
+            0.04731208189673177
+          ]
+        ],
+        [
+          [
+            0.041094097551949184,
+            0.00032590306698515034,
+            0.04960951298541442
+          ],
+          [
+            0.04118335820340739,
+            0.00030829585515246754,
+            0.04965854456260835
+          ],
+          [
+            0.040903643356130004,
+            0.00028571434130436385,
+            0.04962923796415793
+          ],
+          [
+            0.04107327085385084,
+            0.00028592206899676867,
+            0.049648496038903055
+          ],
+          [
+            0.04666648966652228,
+            0.0017404151227026084,
+            0.04932671936397379
+          ],
+          [
+            0.040479801427088645,
+            0.0002786627122016421,
+            0.04963962411209577
+          ]
+        ],
+        [
+          [
+            0.04383113085776994,
+            0.000358892227141738,
+            0.05002968634337607
+          ],
+          [
+            0.044210920731201656,
+            0.0003450012263167694,
+            0.05009759536141162
+          ],
+          [
+            0.04376258970971509,
+            0.00033505694077807645,
+            0.05004801241583382
+          ],
+          [
+            0.04446383930027784,
+            0.0003410175744457666,
+            0.0500599216881001
+          ],
+          [
+            0.046735789408193,
+            0.0008207826185197504,
+            0.04975575434951951
+          ],
+          [
+            0.04272668882253613,
+            0.0003104316939751489,
+            0.050101959155173334
+          ]
+        ]
+      ],
+      "primary_block40_masked_minus_interpolated": -8.926065145821684e-05,
+      "descriptive_bootstrap_95": [
+        -0.00018055714362363542,
+        6.663807100220114e-06
+      ],
+      "masked_wins": 25,
+      "ties": 0,
+      "masked_losses": 15,
+      "per_unit_primary": {
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:0": -0.0003160853500595792,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:1": 3.486418218720533e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:10": -0.0005436344754097752,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:11": -0.0003155308670559076,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:12": -0.0002826170132372574,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:13": -4.041855396282046e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:14": -0.00042195772040708873,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:15": 0.0005171564254655703,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:16": 5.936192426263254e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:17": 0.00018481731261958678,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:18": -0.000150954886844884,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:19": -0.0007702834540830109,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:2": -6.20637187253581e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:20": -0.0001318351482319166,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:21": -0.0002245745043517114,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:22": 0.00015554114435215038,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:23": 0.00029252869571639445,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:24": -0.0004172771634954886,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:25": 0.0007176413791938202,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:26": 0.00027486070564805565,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:27": -0.00015755634306280353,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:28": -0.00015763409364355496,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:29": 7.211693151005366e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:3": 2.5419872564727553e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:30": -0.0003838226784954116,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:31": -7.779244029731264e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:32": -0.0004747359763664638,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:33": -0.00013401598545334514,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:34": 0.0004432865753630222,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:35": -0.0002705351059272172,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:36": -0.00020179574416930718,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:37": 0.0001048764832066798,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:38": -7.952528499894501e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:39": 0.0001046305872806838,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:4": 5.681470004070821e-06,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:5": -0.0003542772628416409,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:6": -8.504498720696488e-05,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:7": -0.0001937436248935498,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:8": -0.0005084241625443048,
+        "data/released/dopamine-spiking-simulated/simulated_40nuerons_50trials_25msbinres_general_format_processed_kernellength24_kernelnum3_trainready.pt:9": 0.00019292679806229285
+      }
+    }
+  }
+}
