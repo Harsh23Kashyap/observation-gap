@@ -1,5 +1,7 @@
 # Observation Gap
 
+[Study website](https://harsh23kashyap.github.io/observation-gap/)
+
 A missing-observation review desk inspired by DUNL's neural deconvolution work. It compares masked inference with interpolation, baseline filling and zero filling on held-out released dopamine recordings, using frozen learned kernels and supplied event support.
 
 The biological registered 40% block-gap comparison favors masking over interpolation in37of39files, but baseline filling narrowly wins the aggregate. The separate simulation interval includeszero. More masked iterations perform worse. See [FINDINGS.md](FINDINGS.md) for exact values and interpretation limits.
