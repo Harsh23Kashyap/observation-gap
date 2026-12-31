@@ -1999,4 +1999,20 @@
           document.getElementById("editor-lines").scrollTop = this.scrollTop;
         });
     </script>
+
+<script id="study-horizontal-scroll">
+document.addEventListener('keydown', (event) => {
+  const region = event.target;
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+      || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
+  if (!(region instanceof HTMLElement)
+      || !region.matches(":is(#trace,#aggregate-chart)[tabindex=\"0\"]")
+      || region.scrollWidth <= region.clientWidth + 1) return;
+
+  const previous = region.scrollLeft;
+  const step = Math.max(40, Math.floor(region.clientWidth / 4));
+  region.scrollBy({left: event.key === 'ArrowRight' ? step : -step, behavior: 'instant'});
+  if (region.scrollLeft !== previous) event.preventDefault();
+});
+</script>
   </body></html>
