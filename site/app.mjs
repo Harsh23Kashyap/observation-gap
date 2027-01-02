@@ -40,7 +40,26 @@ function aggregate(){const kind=$('aggregate-kind').value,d=index.aggregate.data
 }
 const explanation=['Observe the recording. Supplied event onsets and baseline are held fixed.','Hide a stretch. These synthetic gaps remove evidence; they do not observe silence.','Mask the residual. Only observed bins contribute to this policy’s update. Interpolation instead treats filled values as observations.','Check the limit. When an event response is completely hidden, its amplitude may not be identifiable. Prediction is not mechanism recovery.'];
 function stop(){clearInterval(timer);timer=null;$('play').textContent='Play explanation';}
-function explain(){const hidden=phase>0,points=Array.from({length:30},(_,i)=>[25+i*22,90-35*Math.exp(-(((i-13)/4)**2))]);$('explain-figure').innerHTML=`<svg viewBox="0 0 720 145" role="img" aria-label="${esc(explanation[phase])}"><title>${esc(explanation[phase])}</title><line x1="25" x2="685" y1="110" y2="110" stroke="var(--line)"/>${hidden?'<rect x="260" y="18" width="150" height="98" fill="var(--accent)" opacity=".15"/>':''}${points.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="4" fill="${hidden&&i>=11&&i<=17?'var(--line)':'var(--signal)'}"/>`).join('')}<text x="25" y="137">${phase+1} / 4 · ${['Observed input','Synthetic missingness','Observed residual only','Identifiability limit'][phase]}</text>${phase===2?'<path d="M260 15V115M410 15V115" stroke="var(--accent)" stroke-width="3"/>':''}</svg>`;$('explain-text').textContent=explanation[phase];}
+const explanationLabels = ['Observed input', 'Synthetic missingness', 'Observed residual only', 'Identifiability limit'];
+
+function explain() {
+  const hidden = phase > 0;
+  const points = Array.from({ length: 30 }, (_, i) => [25 + i * 22, 90 - 35 * Math.exp(-(((i - 13) / 4) ** 2))]);
+  const label = explanationLabels[phase];
+  const dots = points.map(([x, y], i) => {
+    const color = hidden && i >= 11 && i <= 17 ? 'var(--line)' : 'var(--signal)';
+    return `<circle cx="${x}" cy="${y}" r="4" fill="${color}"/>`;
+  }).join('');
+  const gap = hidden ? '<rect x="260" y="18" width="150" height="98" fill="var(--accent)" opacity=".15"/>' : '';
+  const residual = phase === 2 ? '<path d="M260 15V115M410 15V115" stroke="var(--accent)" stroke-width="3"/>' : '';
+  $('explain-figure').innerHTML =
+    `<p class="explain-phase"><strong>${label}</strong><span>Step ${phase + 1} / ${explanationLabels.length}</span></p>
+      <svg viewBox="0 0 720 124" role="img" aria-label="${esc(explanation[phase])}">
+        <title>${esc(explanation[phase])}</title><line x1="25" x2="685" y1="110" y2="110" stroke="var(--line)"/>${gap}${dots}${residual}
+      </svg>`;
+  $('explain-text').textContent = explanation[phase];
+}
+
 $('step').onclick=()=>{stop();phase=(phase+1)%4;explain();};$('reset').onclick=()=>{stop();phase=0;explain();};$('play').onclick=()=>{if(timer){stop();return;}phase=0;explain();if(matchMedia('(prefers-reduced-motion: reduce)').matches){$('explain-text').textContent+=' Reduced motion: use Next step to continue.';return;}$('play').textContent='Pause';timer=setInterval(()=>{phase++;if(phase>3){phase=3;stop();}explain();},1500);};document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)stop();}).observe($('explanation'));matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',stop);
 function bindControls(){
 $('theme').onclick=()=>{document.body.classList.toggle('light');$('theme').textContent=document.body.classList.contains('light')?'Dark surface':'Light surface';};
