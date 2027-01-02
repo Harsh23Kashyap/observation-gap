@@ -3,3 +3,5 @@
 #trace,#residual,#components,#aggregate-chart{overflow-x:auto}#trace svg,#residual svg,#components svg{min-width:650px}#aggregate-chart svg{min-width:650px}.opening>div,.opening>aside{min-width:0}h1{overflow-wrap:anywhere}
 
 @media(max-width:550px){.selectors{grid-template-columns:1fr}.selectors label:nth-child(2){grid-column:auto;grid-row:auto}.toolbar>label,fieldset{width:100%}}
+
+@media(max-width:760px){#trace svg,#residual svg,#components svg{min-width:0}}

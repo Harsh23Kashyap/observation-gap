@@ -10,12 +10,15 @@ const policy=()=>Number($('policy').value);
 function options(id,values,preferred){const select=$(id),old=preferred??select.value;select.replaceChildren(...values.map(([value,label])=>new Option(label,String(value))));if(values.some(v=>String(v[0])===String(old)))select.value=String(old);}
 function pool(){return index.cases.filter(c=>c.kind===$('kind').value);}
 function cascade(changed){let rows=pool();const fields=[['source','source'],['neuron','neuron'],['trial','trial'],['seed','seed']];const from=changed===true?-1:fields.findIndex(([id])=>id===changed);for(let i=0;i<fields.length;i++){const [id,key]=fields[i];if(i>from){const values=[...new Set(rows.map(c=>c[key]))];options(id,values.map(v=>[v,key==='neuron'?`Neuron ${Number(v)+1}`:key==='trial'?`Trial ${v}`:v]));}rows=rows.filter(c=>String(c[key])===$(id).value);}loadCase();}
+const compactChart=matchMedia('(max-width: 760px)');
 function svgChart(series,{mask=null,events=[],signed=false,title='Saved trial trace',height=270}={}){
- const w=1000,h=height,left=58,right=16,top=20,bottom=34,all=series.flatMap(s=>s.values.filter(v=>v!==null));let min=signed?Math.min(0,...all):0,max=Math.max(...all,.001);if(max===min)max=min+1;const x=i=>left+i/123*(w-left-right),y=v=>h-bottom-(v-min)/(max-min)*(h-bottom-top);
+ const compact=compactChart.matches;
+ const w=compact?300:1000,h=height,left=58,right=compact?30:16,top=20,bottom=34,all=series.flatMap(s=>s.values.filter(v=>v!==null));let min=signed?Math.min(0,...all):0,max=Math.max(...all,.001);if(max===min)max=min+1;const x=i=>left+i/123*(w-left-right),y=v=>h-bottom-(v-min)/(max-min)*(h-bottom-top);
  let out=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title>`;
- if(mask)for(let i=0;i<124;i++)if(!mask[i])out+=`<rect x="${x(i)-3.7}" y="${top}" width="8" height="${h-top-bottom}" fill="var(--accent)" opacity=".12"/>`;
+ const binWidth=x(1)-x(0);
+ if(mask)for(let i=0;i<124;i++)if(!mask[i])out+=`<rect x="${compact?x(i)-binWidth/2:x(i)-3.7}" y="${top}" width="${compact?binWidth:8}" height="${h-top-bottom}" fill="var(--accent)" opacity=".12"/>`;
  for(let j=0;j<4;j++){const v=min+(max-min)*j/3;out+=`<line x1="${left}" x2="${w-right}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" opacity=".5"/><text x="${left-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(2)}</text>`;}
- for(const bin of [0,40,80,123])out+=`<text x="${x(bin)}" y="${h-8}" text-anchor="middle">${bin*25} ms</text>`;
+ for(const bin of [0,40,80,123])out+=`<text x="${x(bin)}" y="${h-8}" text-anchor="${bin===123&&!compact?"end":"middle"}">${bin*25} ms</text>`;
  for(const bin of events)out+=`<line x1="${x(bin)}" x2="${x(bin)}" y1="${top}" y2="${h-bottom}" stroke="var(--muted)" stroke-dasharray="2 5"/>`;
  for(const s of series){let d='',previous=false;s.values.forEach((v,i)=>{if(v===null){previous=false;return;}d+=`${previous?'L':'M'}${x(i).toFixed(2)},${y(v).toFixed(2)} `;previous=true;});out+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="${s.width??2}" ${s.dash?'stroke-dasharray="6 5"':''}/>`;}
  return out+'</svg>';
@@ -31,6 +34,7 @@ function render(){if(!current)return;const d=current.data,c=condition(),p=policy
  $('rank').textContent=`Observed design rank ${rank} / ${active} active responses; full active rank ${d.full_active_rank}. Observed singular values: ${sv.map(v=>v.toFixed(5)).join(', ')}. Full: ${full.map(v=>v.toFixed(5)).join(', ')}. Given onsets are approximately bins 39 and/or 99; the first 40 bins are always visible. Small prediction error alone cannot certify identifiable amplitudes.`;
  if(d.coefficients){const coef=d.coefficients[c][p];$('components').innerHTML=svgChart(coef.map((v,k)=>({values:d.design.map(row=>row[k]*v),color:['var(--signal)','var(--accent)','var(--control)'][k]})),{signed:true,height:190,title:'Additive logit contributions reconstructed from the saved linear predictor'})+'<p class="small">Logit contributions, not separate spike rates. Least-squares decomposition of saved logits; not original saved amplitude values.</p>';}else $('components').textContent='Full active design is rank deficient; a unique component decomposition is not shown.';
 }
+compactChart.addEventListener('change',render);
 const noteKey=()=>`observation-gap:${current.meta.sha256}`;
 function loadNote(){undoNote=null;$('undo').disabled=true;try{$('note').value=localStorage.getItem(noteKey())||'';$('note-status').textContent='Notes are local to this evidence case.';}catch{$('note').value='';$('note-status').textContent='Local storage is unavailable. You can still export a memo.';}}
 function persist(){if(!current)return;try{localStorage.setItem(noteKey(),$('note').value);$('note-status').textContent='Note saved in this browser.';}catch{$('note-status').textContent='Could not save locally. Export your memo to keep it.';}}
